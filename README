@@ -1,0 +1,26 @@
+# To Do List App
+
+Detta är en enkel To Do-applikation byggd med Vanilla JavaScript, HTML och CSS.
+
+## Funktioner
+- Lägga till uppgifter
+- Ta bort uppgifter
+- Redigera uppgifter
+- Markera uppgifter som klara
+
+## Teknologi
+- JavaScript (ES6)
+- HTML
+- CSS
+
+## Beskrivning
+Applikationen är dynamisk och alla element skapas med JavaScript (DOM manipulation).
+
+Användaren kan enkelt hantera sina uppgifter genom att lägga till, redigera eller ta bort dem.
+
+## Test
+En enkel testfunktion har implementerats för att demonstrera grundläggande Test Driven Development (TDD).
+
+## Hur man kör applikationen
+1. Ladda ner projektet
+2. Öppna index.html i webbläsaren

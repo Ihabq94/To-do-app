@@ -1,0 +1,57 @@
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+body {
+  background-color: #f5f3ef;
+  font-family: 'Arial';
+  display: flex;
+  justify-content: center;
+}
+
+#app {
+  width: 400px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #5c4033;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 70%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background-color: #c2a27c;
+  color: white;
+  margin-bottom: 10px;
+}
+
+button {
+    
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background-color: #5c4033;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background-color: #c2a27c;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
